@@ -15,6 +15,15 @@
 <itunes:type>episodic</itunes:type>
 <itunes:explicit>no</itunes:explicit>
 <item>
+<title>Bioinformatics Mini - 2026-11-29: Claude protein sequences; GPT-6 protein design</title>
+<description>Daily bioinformatics briefing from the team Slack channel</description>
+<pubDate>Sun, 29 Nov 2026 12:29:32 +0000</pubDate>
+<enclosure url="https://muse.ai/podcasts/media/1346860011840702/19105e96-a689-49a3-83ba-e5a60884bee3/ep-c3ef8eaa-3056-41bf-a212-e8bf79e46f73.mp3" length="4818558" type="audio/mpeg"/>
+<guid isPermaLink="true">https://muse.ai/podcasts/media/1346860011840702/19105e96-a689-49a3-83ba-e5a60884bee3/ep-c3ef8eaa-3056-41bf-a212-e8bf79e46f73.mp3</guid>
+<itunes:duration>599</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
 <title>Genetics Mini - 2026-11-27: Diagnostic discordance in DDD vs 100kGP</title>
 <description>Daily genetics briefing from the team Slack channel</description>
 <pubDate>Fri, 27 Nov 2026 12:45:37 +0000</pubDate>
