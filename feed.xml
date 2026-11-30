@@ -15,6 +15,15 @@
 <itunes:type>episodic</itunes:type>
 <itunes:explicit>no</itunes:explicit>
 <item>
+<title>Genetics Mini - 2026-11-30: GBA1 cognitive decline in Parkinson's disease</title>
+<description>Daily genetics briefing from the team Slack channel</description>
+<pubDate>Mon, 30 Nov 2026 12:47:11 +0000</pubDate>
+<enclosure url="https://muse.ai/podcasts/media/1346860011840702/19105e96-a689-49a3-83ba-e5a60884bee3/ep-313e3ad3-a296-455c-890d-1a452464684b.mp3" length="2300862" type="audio/mpeg"/>
+<guid isPermaLink="true">https://muse.ai/podcasts/media/1346860011840702/19105e96-a689-49a3-83ba-e5a60884bee3/ep-313e3ad3-a296-455c-890d-1a452464684b.mp3</guid>
+<itunes:duration>285</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
 <title>Bioinformatics Mini - 2026-11-29: Claude protein sequences; GPT-6 protein design</title>
 <description>Daily bioinformatics briefing from the team Slack channel</description>
 <pubDate>Sun, 29 Nov 2026 12:29:32 +0000</pubDate>
