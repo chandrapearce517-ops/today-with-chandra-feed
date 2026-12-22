@@ -15,6 +15,15 @@
 <itunes:type>episodic</itunes:type>
 <itunes:explicit>no</itunes:explicit>
 <item>
+<title>Bioinformatics Mini - 2026-12-22: VarSeq 3.1 AI interpretation; VEP underperformance on gain-of-function</title>
+<description>Daily bioinformatics briefing from the team Slack channel</description>
+<pubDate>Tue, 22 Dec 2026 12:25:20 +0000</pubDate>
+<enclosure url="https://muse.ai/podcasts/media/1346860011840702/19105e96-a689-49a3-83ba-e5a60884bee3/ep-ccf1fd42-3ed9-4ca9-8684-65438d84cde1.mp3" length="8800868" type="audio/mpeg"/>
+<guid isPermaLink="true">https://muse.ai/podcasts/media/1346860011840702/19105e96-a689-49a3-83ba-e5a60884bee3/ep-ccf1fd42-3ed9-4ca9-8684-65438d84cde1.mp3</guid>
+<itunes:duration>548</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
 <title>Genetics Mini - 2026-12-21: PERLoF phenotypic-effect variant scoring</title>
 <description>Daily genetics briefing from the team Slack channel</description>
 <pubDate>Mon, 21 Dec 2026 12:49:36 +0000</pubDate>
