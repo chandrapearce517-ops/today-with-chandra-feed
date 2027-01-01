@@ -15,6 +15,15 @@
 <itunes:type>episodic</itunes:type>
 <itunes:explicit>no</itunes:explicit>
 <item>
+<title>Genetics Mini - 2027-01-01: STXBP1 EEG alpha-theta biomarker</title>
+<description>Daily genetics briefing from the team Slack channel</description>
+<pubDate>Fri, 01 Jan 2027 12:42:14 +0000</pubDate>
+<enclosure url="https://muse.ai/podcasts/media/1346860011840702/19105e96-a689-49a3-83ba-e5a60884bee3/ep-236dbe84-2644-490f-975e-5dde9a2b11e6.mp3" length="4730852" type="audio/mpeg"/>
+<guid isPermaLink="true">https://muse.ai/podcasts/media/1346860011840702/19105e96-a689-49a3-83ba-e5a60884bee3/ep-236dbe84-2644-490f-975e-5dde9a2b11e6.mp3</guid>
+<itunes:duration>294</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
 <title>Genetics Mini - 2026-12-31: Prenatal valproate and cord-blood DNA methylation</title>
 <description>Daily genetics briefing from the team Slack channel</description>
 <pubDate>Thu, 31 Dec 2026 12:42:23 +0000</pubDate>
