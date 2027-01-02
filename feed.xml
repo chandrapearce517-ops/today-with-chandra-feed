@@ -15,6 +15,15 @@
 <itunes:type>episodic</itunes:type>
 <itunes:explicit>no</itunes:explicit>
 <item>
+<title>Genetics Mini - 2027-01-02: Parental mosaicism and de novo recurrence risk</title>
+<description>Daily genetics briefing from the team Slack channel</description>
+<pubDate>Sat, 02 Jan 2027 12:42:30 +0000</pubDate>
+<enclosure url="https://muse.ai/podcasts/media/1346860011840702/19105e96-a689-49a3-83ba-e5a60884bee3/ep-ac020fb4-779b-4731-9185-d64f4e6e829d.mp3" length="4737380" type="audio/mpeg"/>
+<guid isPermaLink="true">https://muse.ai/podcasts/media/1346860011840702/19105e96-a689-49a3-83ba-e5a60884bee3/ep-ac020fb4-779b-4731-9185-d64f4e6e829d.mp3</guid>
+<itunes:duration>294</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
 <title>Bioinformatics Mini - 2027-01-02: KCNQ2 likelihood-based functional score</title>
 <description>Daily bioinformatics briefing from the team Slack channel</description>
 <pubDate>Sat, 02 Jan 2027 12:28:33 +0000</pubDate>
